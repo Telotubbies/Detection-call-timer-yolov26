@@ -1,0 +1,26 @@
+{
+  "video_source": "cctv_feed",
+  "fps": 25.0,
+  "generated_at": "2026-06-01T19:28:08.675458Z",
+  "total_events": 2,
+  "events": [
+    {
+      "event_type": "phone_call",
+      "person_id": 3,
+      "phone_call_start": 4.0,
+      "phone_call_end": 29.0,
+      "phone_call_duration": 25.0,
+      "start_frame": 100,
+      "end_frame": 725
+    },
+    {
+      "event_type": "phone_call",
+      "person_id": 7,
+      "phone_call_start": 8.0,
+      "phone_call_end": 18.0,
+      "phone_call_duration": 10.0,
+      "start_frame": 200,
+      "end_frame": 450
+    }
+  ]
+}

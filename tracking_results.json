@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-06-03T12:48:30.589210Z",
+  "model": "/home/supawich/Kanproject-20260601T151010Z-3-001/Kanproject/LoadingRoomv3 -P.H.P-.yolo26/runs/detect/runs/train/yolo26x_phase2/weights/best.pt",
+  "conf": 0.15,
+  "tracker": "botsort.yaml",
+  "videos": [
+    {
+      "video": "7d76e90a-e664-4333-8e02-e8a0894b75ef.mp4",
+      "output_video": "/home/supawich/Kanproject-20260601T151010Z-3-001/Kanproject/LoadingRoomv3 -P.H.P-.yolo26/output_videos/output_7d76e90a-e664-4333-8e02-e8a0894b75ef.mp4",
+      "fps": 25.0,
+      "total_frames": 9997,
+      "duration_sec": 399.88,
+      "total_events": 0,
+      "events": []
+    },
+    {
+      "video": "6bd17859-3634-4caa-b1ab-2a27b02cd0f0.mp4",
+      "output_video": "/home/supawich/Kanproject-20260601T151010Z-3-001/Kanproject/LoadingRoomv3 -P.H.P-.yolo26/output_videos/output_6bd17859-3634-4caa-b1ab-2a27b02cd0f0.mp4",
+      "fps": 25.0,
+      "total_frames": 2502,
+      "duration_sec": 100.08,
+      "total_events": 0,
+      "events": []
+    },
+    {
+      "video": "6bd17859-3634-4caa-b1ab-2a27b02cd0f0 (1).mp4",
+      "output_video": "/home/supawich/Kanproject-20260601T151010Z-3-001/Kanproject/LoadingRoomv3 -P.H.P-.yolo26/output_videos/output_6bd17859-3634-4caa-b1ab-2a27b02cd0f0 (1).mp4",
+      "fps": 25.0,
+      "total_frames": 2502,
+      "duration_sec": 100.08,
+      "total_events": 0,
+      "events": []
+    }
+  ]
+}

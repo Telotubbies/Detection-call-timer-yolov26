@@ -1,0 +1,52 @@
+# ── Model weights (large) ──────────────────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# ── Videos ─────────────────────────────────────────────────────────────────
+*.mp4
+*.avi
+*.mov
+*.mkv
+output_videos/
+
+# ── Dataset images (committed via Roboflow, not git) ───────────────────────
+train/images/
+valid/images/
+test/images/
+train/labels.cache
+valid/labels.cache
+test/labels.cache
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# ── Jupyter ─────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── MLflow (large artifact store) ──────────────────────────────────────────
+runs/mlflow/
+
+# ── YOLO cache ──────────────────────────────────────────────────────────────
+runs/detect/runs/train/*/weights/
+runs/detect/runs/train/*/train_batch*.jpg
+runs/detect/runs/train/*/val_batch*.jpg
+runs/detect/runs/train/*/labels*.jpg
+
+# ── Keep eval artefacts & curves ────────────────────────────────────────────
+!runs/detect/runs/train/yolo26x_phase1/*.png
+!runs/detect/runs/train/yolo26x_phase1/results.png
+!runs/detect/runs/train/yolo26x_phase2/*.png
+!runs/detect/runs/train/yolo26x_phase2/results.png
+!runs/detect/runs/eval/yolo26x_test/*.png
+!runs/detect/runs/eval/yolo26x_test/*.jpg
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+.DS_Store
+*.log
